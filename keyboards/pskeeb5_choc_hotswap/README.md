@@ -9,7 +9,7 @@ The pskeeb5 is a 36 key split keyboard, designed with simplicity and portability
 
 * Keyboard Maintainer: [Klesh Wong](https://github.com/klesh)
 * Hardware Supported: RP2040-Zero
-* Hardware Availability: https://github.com/diepala/pskeeb5
+* Hardware Availability: https://github.com/klesh/pskeeb5
 
 Make example for this keyboard (after setting up your build environment):
 
